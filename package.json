@@ -1,0 +1,10 @@
+{
+  "name": "collabflow",
+  "private": true,
+  "scripts": {
+    "install:all": "npm i && npm i --prefix gateway && npm i --prefix board-service && npm i --prefix realtime-service && npm i --prefix frontend",
+    "db:init": "node scripts/init-db.js",
+    "dev": "concurrently -n gateway,board,realtime,web -c blue,green,magenta,yellow \"npm run dev --prefix gateway\" \"npm run dev --prefix board-service\" \"npm run dev --prefix realtime-service\" \"npm run dev --prefix frontend\""
+  },
+  "dependencies": { "concurrently": "^8.2.2", "dotenv": "^16.4.5", "pg": "^8.11.5" }
+}
