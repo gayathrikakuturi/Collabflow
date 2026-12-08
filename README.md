@@ -138,10 +138,3 @@ collabflow/
 - Refresh tokens and rate limiting at the gateway
 - Containerize each service and add CI
 
-## Resume summary
-
-> Engineered a full-stack, multi-user Kanban platform using React (Vite), Node.js (Express) and PostgreSQL, structured as three decoupled microservices (API Gateway, Board & Task Service, Realtime Activity Service). Implemented centralized JWT authentication with `x-user-id` header injection, many-to-many workspace access control, ACID transactions and internal service-to-service event webhooks. Integrated a `ws` WebSocket server to sync task updates and an append-only audit log across active team sessions in real time.
-
-## License
-
-MIT
